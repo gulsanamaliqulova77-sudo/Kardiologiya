@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xizmatlar boshqaruvi (ES6)</title>
+    <link rel="stylesheet" href="main.css">
+    <script type="module" src="index.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Kardiologiya va tibbiy diagnostika markazi</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Yangi xizmat qo'shish</h2>
+
+            <form id="xizmat-form">
+                <div class="maydon">
+                    <label for="nom">Xizmat nomi:</label>
+                    <input type="text" id="nom" name="nom" required minlength="3" placeholder="Masalan: Veloergometriya">
+                </div>
+
+                <div class="maydon">
+                    <label for="kategoriya">Bo'lim:</label>
+                    <select id="kategoriya" name="kategoriya">
+                        <option value="Qabul">Qabul</option>
+                        <option value="Diagnostika">Diagnostika</option>
+                        <option value="Laboratoriya">Laboratoriya</option>
+                    </select>
+                </div>
+
+                <div class="maydon">
+                    <label for="shifokor">Shifokor:</label>
+                    <select id="shifokor" name="shifokor">
+                        <option value="Belgilanmagan">Belgilanmagan</option>
+                    </select>
+                </div>
+
+                <div class="maydon">
+                    <label for="narx">Narxi (so'm):</label>
+                    <input type="number" id="narx" name="narx" min="0" step="1000" required>
+                </div>
+
+                <button type="submit">Qo'shish</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Xizmatlar ro'yxati</h2>
+
+            <div class="boshqaruv">
+                <div class="maydon">
+                    <label for="qidiruv">Qidiruv:</label>
+                    <input type="search" id="qidiruv" placeholder="Xizmat nomini yozing...">
+                </div>
+
+                <div class="maydon">
+                    <label for="filtr">Bo'lim bo'yicha:</label>
+                    <select id="filtr">
+                        <option value="hammasi">Hammasi</option>
+                        <option value="Qabul">Qabul</option>
+                        <option value="Diagnostika">Diagnostika</option>
+                        <option value="Laboratoriya">Laboratoriya</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="button" id="saralash-btn">Narx bo'yicha saralash</button>
+            <button type="button" id="xato-sinash-btn">Xatoni sinash (noto'g'ri manzil)</button>
+            <div id="spinner-blok" class="spinner-blok" hidden>
+                <div class="spinner"></div>
+                <p>Ma'lumotlar yuklanmoqda...</p>
+            </div>
+            <div id="xato-blok" class="xato-blok" hidden>
+                <p id="xato-matn"></p>
+                <button type="button" id="qayta-btn">Qayta urinish</button>
+            </div>
+
+            <p id="hisob"></p>
+            <p id="statistika" class="statistika"></p>
+            <p id="bosh-xabar" hidden>Mos xizmat topilmadi.</p>
+
+            <div id="royxat" class="kartalar"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p id="footer-matn"></p>
+    </footer>
+</body>
+</html>
