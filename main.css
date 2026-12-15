@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f3f7f6;
+}
+
+header {
+    background-color: #0f3d4a;
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+h2, h3 {
+    color: #0f3d4a;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+form,
+.boshqaruv {
+    background-color: white;
+    border: 1px solid #c9d8d6;
+    padding: 16px;
+}
+
+.boshqaruv {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+}
+
+.maydon {
+    margin-bottom: 12px;
+}
+
+.maydon label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="search"],
+select {
+    padding: 8px;
+    font-size: 16px;
+    min-width: 220px;
+}
+.kartalar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #c9d8d6;
+    border-left: 5px solid #b3262e;
+    padding: 16px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    margin: 4px 0;
+}
+button {
+    background-color: #b3262e;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 8px;
+    margin-right: 6px;
+}
+
+button:hover {
+    background-color: #8e1d24;
+}
+.tahrir-btn {
+    background-color: #0f3d4a;
+}
+
+.tahrir-btn:hover {
+    background-color: #0a2a33;
+}
+.spinner-blok {
+    text-align: center;
+    padding: 20px;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto;
+    border: 5px solid #c9d8d6;
+    border-top-color: #b3262e;
+    border-radius: 50%;
+    animation: aylanish 1s linear infinite;
+}
+
+@keyframes aylanish {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.xato-blok {
+    background-color: #fdecea;
+    border: 1px solid #b3262e;
+    color: #8e1d24;
+    padding: 12px 16px;
+    margin-top: 12px;
+}
+
+footer {
+    background-color: #0f3d4a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

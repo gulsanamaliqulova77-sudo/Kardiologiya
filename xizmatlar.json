@@ -1,0 +1,8 @@
+[
+    { "id": 1, "nomi": "Kardiolog qabuli", "kategoriya": "Qabul", "narx": 150000, "shifokorId": 1 },
+    { "id": 2, "nomi": "EKG", "kategoriya": "Diagnostika", "narx": 80000, "shifokorId": 3 },
+    { "id": 3, "nomi": "Exokardiografiya", "kategoriya": "Diagnostika", "narx": 250000, "shifokorId": 2 },
+    { "id": 4, "nomi": "Xolter monitoring", "kategoriya": "Diagnostika", "narx": 350000, "shifokorId": 3 },
+    { "id": 5, "nomi": "Qon tahlili", "kategoriya": "Laboratoriya", "narx": 60000, "shifokorId": 4 },
+    { "id": 6, "nomi": "Xolesterin tahlili", "kategoriya": "Laboratoriya", "narx": 70000, "shifokorId": 4 }
+]
