@@ -1,0 +1,9 @@
+[
+  { "id": 1, "nomi": "EKG (elektrokardiogramma)", "turi": "Diagnostika", "narx": 80000 },
+  { "id": 2, "nomi": "Exo-KG (yurak UZI)", "turi": "Diagnostika", "narx": 150000 },
+  { "id": 3, "nomi": "Xolter monitoring (24 soat)", "turi": "Diagnostika", "narx": 250000 },
+  { "id": 4, "nomi": "Kardiolog maslahati", "turi": "Konsultatsiya", "narx": 100000 },
+  { "id": 5, "nomi": "Qon bosimini nazorat qilish", "turi": "Konsultatsiya", "narx": 40000 },
+  { "id": 6, "nomi": "Qonda xolesterin tahlili", "turi": "Laboratoriya", "narx": 60000 },
+  { "id": 7, "nomi": "Troponin testi", "turi": "Laboratoriya", "narx": 90000 }
+]
