@@ -1,0 +1,122 @@
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f3f7f6;
+}
+header {
+    display: flex;
+    justify-content: space-around;
+    background-color: aqua;
+    color: white;
+    padding: 20px;
+    border: solid;
+}
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 26px;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 18px;
+    border: solid white;
+    font-size: 22px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+.sahifa {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h2, h3 {
+    color: #0f3d4a;
+}
+article {
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-left: 5px solid #b3262e;
+    padding: 10px 15px;
+    margin-bottom: 12px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-size: 14px;
+}
+form {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+}
+
+.maydon {
+    margin-bottom: 15px;
+}
+.maydon label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+.maydon input,
+.maydon select,
+.maydon textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+}
+
+fieldset {
+    margin-bottom: 15px;
+}
+button {
+    background-color: #b3262e;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8e1d24;
+}
+aside {
+    background-color: #fff8e1;
+    border: 1px solid #e0cf9b;
+    padding: 15px;
+    margin-top: 20px;
+}
+footer {
+    background-color: #0f3d4a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer address {
+    font-style: normal;
+}

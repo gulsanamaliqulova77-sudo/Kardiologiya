@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kardiologiya va tibbiy diagnostika markazi: EKG, exokardiografiya, Xolter monitoring va kardiolog qabuli.">
+    <title>Kardiologiya va tibbiy diagnostika markazi</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <h1>Kardiologiya va tibbiy diagnostika markazi</h1>
+        <nav aria-label="Asosiy menyu">
+            <ul>
+                <li><a href="#xizmatlar">Xizmatlar</a></li>
+                <li><a href="#markaz">Markaz haqida</a></li>
+                <li><a href="#qabul">Qabulga yozilish</a></li>
+                <li><a href="#aloqa">Bog'lanish</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="sahifa">
+        <main>
+            <section id="xizmatlar">
+                <h2>Xizmatlarimiz</h2>
+                <article>
+                    <h3>Kardiolog qabuli</h3>
+                    <p>Shifokor shikoyatlaringizni eshitadi, qon bosimi va yurak urishini o'lchaydi, kerakli tekshiruvlarni tayinlaydi.</p>
+                </article>
+                <article>
+                    <h3>EKG va Xolter monitoring</h3>
+                    <p>Elektrokardiogramma yurak ishining elektr faolligini yozib oladi. Xolter monitoring esa yurak ritmini sutka davomida kuzatadi.</p>
+                </article>
+                <article>
+                    <h3>Exokardiografiya (yurak UTT)</h3>
+                    <p>Ultratovush yordamida yurak kameralari, qopqoqlari va qon oqimi tekshiriladi. Tekshiruv og'riqsiz o'tadi.</p>
+                </article>
+            </section>
+            <section id="markaz">
+                <h2>Markaz haqida</h2>
+                <p>Markazimizda yurak kasalliklarini aniqlash va nazorat qilish uchun zamonaviy diagnostika uskunalari va tajribali kardiologlar xizmat ko'rsatadi.</p>
+                <figure>
+                    <picture>
+                        <source media="(min-width: 800px)" srcset="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdXhfMXrTJQH0s9DSXDSH5fkKWXLu6s14xnTOLaZejog&s=10">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdXhfMXrTJQH0s9DSXDSH5fkKWXLu6s14xnTOLaZejog&s=10" alt="Ekranda ko'rinayotgan EKG chizig'i" loading="lazy">
+                    </picture>
+                    <figcaption>1-rasm. EKG tekshiruvi natijasi</figcaption>
+                </figure>
+                <figure>
+                    <picture>
+                        <source media="(min-width: 800px)" srcset="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmUhPd_HH86QW-EtYo4WtjvtX5Hdx6QM6fb7jrgkKZvw&s=10">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmUhPd_HH86QW-EtYo4WtjvtX5Hdx6QM6fb7jrgkKZvw&s=10"" alt="Yurak belgisi va yurak urishi chizig'i" loading="lazy">
+                    </picture>
+                    <figcaption>2-rasm. Yurak faoliyatini tekshirish</figcaption>
+                </figure>
+            </section>
+            <section id="qabul">
+                <h2>Qabulga yozilish</h2>
+                <form action="/submit" method="POST">
+                    <div class="maydon">
+                        <label for="name">Ism-familiya:</label>
+                        <input type="text" id="name" name="name" required minlength="3" placeholder="Ali Aliyevich">
+                    </div>
+                    <div class="maydon">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="ali@example.com">
+                    </div>
+                    <div class="maydon">
+                        <label for="phone">Telefon (+998):</label>
+                        <input type="tel" id="phone" name="phone" pattern="\+998[0-9]{9}" placeholder="+998901234567" required>
+                    </div>
+                    <div class="maydon">
+                        <label for="bdate">Tug'ilgan sana:</label>
+                        <input type="date" id="bdate" name="bdate" required>
+                    </div>
+                    <div class="maydon">
+                        <label for="age">Yoshingiz:</label>
+                        <input type="number" id="age" name="age" min="1" max="120" required>
+                    </div>
+                    <div class="maydon">
+                        <label for="xizmat">Xizmat turi:</label>
+                        <select id="xizmat" name="xizmat" required>
+                            <option value="">Tanlang</option>
+                            <option value="kardiolog">Kardiolog qabuli</option>
+                            <option value="ekg">EKG / Xolter monitoring</option>
+                            <option value="exo">Exokardiografiya</option>
+                        </select>
+                    </div>
+                    <fieldset>
+                        <legend>Qabul turi:</legend>
+                        <input type="radio" id="birinchi" name="qabul" value="birinchi" checked>
+                        <label for="birinchi">Birinchi marta</label>
+                        <input type="radio" id="takroriy" name="qabul" value="takroriy">
+                        <label for="takroriy">Takroriy</label>
+                    </fieldset>
+                    <div class="maydon">
+                        <label for="izoh">Shikoyat yoki izoh:</label>
+                        <textarea id="izoh" name="izoh" rows="4" maxlength="300" placeholder="Qisqacha yozing"></textarea>
+                    </div>
+                    <div class="rozilik">
+                        <input type="checkbox" id="rozi" name="rozi" required>
+                        <label for="rozi">Ma'lumotlarimni qayta ishlashga roziman</label>
+                    </div>
+                    <button type="submit">Ro'yxatdan o'tish</button>
+                </form>
+            </section>
+        </main>
+        <aside>
+            <h2>Qabul vaqti</h2>
+            <ul>
+                <li>Dushanba - Juma: 08:00 - 18:00</li>
+                <li>Shanba: 09:00 - 14:00</li>
+                <li>Yakshanba: dam olish kuni</li>
+            </ul>
+            <h2>Shoshilinch holat</h2>
+            <p>Ko'krakda kuchli og'riq yoki nafas qisilishi bo'lsa, kutmasdan <strong>103</strong> ga qo'ng'iroq qiling.</p>
+        </aside>
+    </div>
+    <footer id="aloqa">
+        <p>Telefon: +998 90 000 00 00</p>
+        <address>Manzil: Jizzax shahri</address>
+        <p>&copy; 2026 Kardiologiya va tibbiy diagnostika markazi</p>
+    </footer>
+</body>
+</html>
