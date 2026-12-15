@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 const forma = document.querySelector("#xizmat-form");
 const nomInput = document.querySelector("#nom");
 const kategoriyaSelect = document.querySelector("#kategoriya");
@@ -133,3 +134,18 @@ for (const xizmat of boshlangich) {
     royxat.appendChild(kartaYarat(xizmat.nomi, xizmat.kategoriya, xizmat.narx));
 }
 hisobniYangila();
+=======
+let bosim1 = 120;
+let bosim2 = bosim1;
+bosim2 = 140;
+console.log(`bosim1 = ${bosim1}, bosim2 = ${bosim2}`); 
+
+let bemorA = { ism: "Ali", bosim: 150 };
+let bemorB = bemorA;
+bemorB.bosim = 120;
+console.log(bemorA.bosim); 
+
+let bemorC = { ...bemorA };
+bemorC.bosim = 130;
+console.log(bemorA.bosim); 
+>>>>>>> 9174d42e1f3683020271399f8052e23494540d67
