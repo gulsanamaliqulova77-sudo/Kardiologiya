@@ -1,0 +1,115 @@
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f3f7f6;
+}
+h2, h3 {
+    color: #0f3d4a;
+}
+header {
+    background-color: #0f3d4a;
+    color: white;
+    padding: 16px;
+}
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;          
+    flex-wrap: wrap;        
+    gap: 10px 20px;         
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px;
+}
+.kartalar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.karta {
+    background-color: white;
+    border: 1px solid #c9d8d6;
+    border-left: 5px solid #b3262e;
+    padding: 16px;
+}
+.karta h3 {
+    margin-top: 0;
+}
+footer {
+    background-color: #0f3d4a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer p {
+    margin: 4px 0;
+}
+@media (max-width: 375px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+}
+@media (min-width: 768px) {
+    header {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;
+        padding: 20px 30px;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 26px;
+    }
+
+    main {
+        padding: 24px;
+    }
+
+    .kartalar {
+        gap: 24px;
+    }
+}
+@media (min-width: 1200px) {
+    header {
+        padding: 24px 60px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    main {
+        max-width: 1100px;
+        padding: 40px;
+    }
+
+    .kartalar {
+        gap: 30px;
+    }
+}
