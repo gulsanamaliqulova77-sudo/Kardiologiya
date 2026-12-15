@@ -1,0 +1,6 @@
+[
+    { "id": 1, "ism": "Karimov Aziz", "mutaxassislik": "Kardiolog", "tajriba": 12 },
+    { "id": 2, "ism": "Rahimova Nodira", "mutaxassislik": "Exokardiografiya shifokori", "tajriba": 8 },
+    { "id": 3, "ism": "Tursunov Bobur", "mutaxassislik": "Funksional diagnostika", "tajriba": 5 },
+    { "id": 4, "ism": "Yusupova Malika", "mutaxassislik": "Laboratoriya shifokori", "tajriba": 7 }
+]
